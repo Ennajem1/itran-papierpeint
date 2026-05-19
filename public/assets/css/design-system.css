@@ -1,0 +1,70 @@
+/* ═══════════════════════════════════════════════════════════════
+   ITRAN PAPIER PEINT — DESIGN SYSTEM
+   All design tokens. Gold & Midnight Blue brand palette.
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── Brand Core ────────────────────────────────────────────── */
+  --color-primary:       #1a1a2e;
+  --color-primary-rgb:   26, 26, 46;
+  --color-accent:        #c9a96e;
+  --color-accent-rgb:    201, 169, 110;
+  --color-accent-light:  #e8d5b0;
+  --color-accent-dark:   #a07840;
+  --color-warm:          #f5f0e8;
+
+  /* ── Text ──────────────────────────────────────────────────── */
+  --color-text:          #2d2d2d;
+  --color-text-muted:    #7a7a7a;
+  --color-text-light:    #a0a0a0;
+
+  /* ── UI ────────────────────────────────────────────────────── */
+  --color-bg:            #ffffff;
+  --color-bg-warm:       #f5f0e8;
+  --color-bg-light:      #fafaf8;
+  --color-bg-dark:       #1a1a2e;
+  --color-border:        #e8e0d0;
+  --color-success:       #2a7a4b;
+  --color-error:         #c0392b;
+  --color-info:          #2563eb;
+
+  /* ── Spacing Scale ─────────────────────────────────────────── */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-5: 20px;  --space-6: 24px;
+  --space-8: 32px;  --space-10: 40px; --space-12: 48px;
+  --space-16: 64px; --space-20: 80px;
+
+  /* ── Typography Scale ──────────────────────────────────────── */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+
+  /* ── Border Radius ─────────────────────────────────────────── */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ───────────────────────────────────────────────── */
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg:   0 12px 40px rgba(0,0,0,0.12);
+  --shadow-gold: 0 8px 30px rgba(201,169,110,0.3);
+
+  /* ── Transitions ───────────────────────────────────────────── */
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Layout ────────────────────────────────────────────────── */
+  --container-max:    1200px;
+  --container-narrow: 800px;
+  --nav-height:       72px;
+}

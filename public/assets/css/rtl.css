@@ -1,0 +1,42 @@
+/* RTL specific overrides */
+html[dir="rtl"] {
+  /* Fonts */
+  font-family: 'Tajawal', 'Arabic UI Text', sans-serif;
+  line-height: 1.9;
+  font-size: 1rem;
+}
+
+html[dir="rtl"] h1, 
+html[dir="rtl"] h2, 
+html[dir="rtl"] h3 {
+  font-family: 'Tajawal', sans-serif;
+}
+
+html[dir="rtl"] body {
+  text-align: right;
+}
+
+/* Logical Properties */
+html[dir="rtl"] .badge {
+  left: auto;
+  right: var(--space-3);
+}
+
+html[dir="rtl"] .nav-container {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .header-actions {
+  flex-direction: row-reverse;
+}
+
+/* Icons mirroring where necessary */
+html[dir="rtl"] .icon-arrow {
+  transform: scaleX(-1);
+}
+
+/* Margin/Padding logical resets */
+html[dir="rtl"] .ms-auto { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .me-auto { margin-right: 0; margin-left: auto; }
+html[dir="rtl"] .ps-4 { padding-left: 0; padding-right: var(--space-4); }
+html[dir="rtl"] .pe-4 { padding-right: 0; padding-left: var(--space-4); }
