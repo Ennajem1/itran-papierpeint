@@ -31,7 +31,7 @@ class OrdersController {
         )->fetchColumn();
 
         $pages  = ceil($total / $perPage);
-        $title  = 'Commandes | Admin Itran Papier Peint';
+        $title  = 'Commandes | Admin ITRAN WALLS';
         ob_start();
         require \BASE_PATH . '/src/Views/pages/admin/orders.php';
         $content = ob_get_clean();

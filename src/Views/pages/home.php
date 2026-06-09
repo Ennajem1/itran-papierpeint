@@ -1,11 +1,11 @@
 <!-- ═══════════════════════════════════════════════════════════════
-     HOME PAGE — ItranPapierPeint.com
+     HOME PAGE — ItranWalls.com
      ═══════════════════════════════════════════════════════════════ -->
 
 <!-- ── 1. HERO SECTION ───────────────────────────────────────── -->
 <section class="hero">
   <div class="hero-bg">
-    <img src="/assets/img/brand/hero.png" alt="Salon marocain luxueux avec papier peint Itran" loading="eager">
+    <img src="/assets/img/brand/hero.png" alt="Salon marocain luxueux avec papier peint ITRAN WALLS" loading="eager">
   </div>
   <div class="container">
     <div class="hero-content">

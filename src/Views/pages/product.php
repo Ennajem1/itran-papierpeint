@@ -105,7 +105,7 @@
       <?php if ($product['is_sample_available']): ?>
       <div class="sample-cta">
         <p>🎨 <strong>Commander un échantillon</strong> — <?= number_format($product['sample_price'], 0, ',', ' ') ?> MAD (frais de livraison inclus)</p>
-        <a href="https://wa.me/212XXXXXXXXX?text=Bonjour, je souhaite commander un échantillon de: <?= urlencode($product['name']) ?>" 
+        <a href="https://wa.me/<?= preg_replace('/[^0-9]/', '', $_ENV['WHATSAPP_NUMBER'] ?? '212XXXXXXXXX') ?>?text=<?= urlencode('Bonjour ITRAN WALLS, je souhaite commander un échantillon de: ' . $product['name']) ?>"
            class="btn btn-whatsapp btn-sm" target="_blank">Commander via WhatsApp</a>
       </div>
       <?php endif; ?>

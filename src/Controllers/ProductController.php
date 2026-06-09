@@ -29,7 +29,7 @@ class ProductController {
         $related  = $this->model->getRelated($product['id'], 4);
 
         $lang = Lang::current();
-        $title            = $product['meta_title'] ?: $product['name'] . ' | Itran Papier Peint';
+        $title            = $product['meta_title'] ?: $product['name'] . ' | ITRAN WALLS';
         $meta_description = $product['meta_description'] ?: $product['short_desc'] ?? '';
 
         ob_start();

@@ -16,7 +16,7 @@ class SearchController {
             $products = $this->model->search($query, 24);
         }
 
-        $title            = $query ? "Résultats pour \"{$query}\" | Itran Papier Peint" : 'Recherche | Itran Papier Peint';
+        $title            = $query ? "Résultats pour \"{$query}\" | ITRAN WALLS" : 'Recherche | ITRAN WALLS';
         $meta_description = 'Recherchez parmi notre catalogue de papiers peints.';
 
         ob_start();

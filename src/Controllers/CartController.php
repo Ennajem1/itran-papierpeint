@@ -15,7 +15,7 @@ class CartController {
         $shipping  = $this->cart->shipping();
         $total     = $this->cart->total();
 
-        $title = 'Mon Panier | Itran Papier Peint';
+        $title = 'Mon Panier | ITRAN WALLS';
         ob_start();
         require BASE_PATH . '/src/Views/pages/cart.php';
         $content = ob_get_clean();

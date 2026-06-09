@@ -3,8 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($title ?? 'Itran Papier Peint | Papier Peint Maroc') ?></title>
-    <meta name="description" content="<?= htmlspecialchars($meta_description ?? 'Itran Papier Peint — Spécialiste N°1 du papier peint au Maroc. Livraison partout au Maroc.') ?>">
+    <title><?= htmlspecialchars($title ?? 'ITRAN WALLS | Papier Peint Maroc') ?></title>
+    <meta name="description" content="<?= htmlspecialchars($meta_description ?? 'ITRAN WALLS — Spécialiste N°1 du papier peint au Maroc. Livraison partout au Maroc.') ?>">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="<?= htmlspecialchars(($_ENV['APP_URL'] ?? 'https://itranwalls.com') . parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)) ?>">
+    <meta property="og:title" content="<?= htmlspecialchars($title ?? 'ITRAN WALLS | Papier Peint Maroc') ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($meta_description ?? 'ITRAN WALLS — Spécialiste N°1 du papier peint au Maroc.') ?>">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<?= htmlspecialchars(($_ENV['APP_URL'] ?? 'https://itranwalls.com') . ($_SERVER['REQUEST_URI'] ?? '/')) ?>">
+    <meta property="og:image" content="<?= htmlspecialchars($_ENV['APP_URL'] ?? 'https://itranwalls.com') ?>/assets/img/brand/hero.png">
+    <meta property="og:site_name" content="ITRAN WALLS">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?= htmlspecialchars($title ?? 'ITRAN WALLS') ?>">
+    <meta name="twitter:description" content="<?= htmlspecialchars($meta_description ?? 'ITRAN WALLS — Spécialiste N°1 du papier peint au Maroc.') ?>">
     
     <!-- Favicon — Brand Logo -->
     <link rel="icon" type="image/png" href="/assets/img/brand/logo.png">

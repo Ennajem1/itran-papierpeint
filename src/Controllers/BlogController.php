@@ -25,7 +25,7 @@ class BlogController {
         $total = (int)$this->db->query("SELECT COUNT(*) FROM blog_posts WHERE is_published = 1")->fetchColumn();
         $pages = ceil($total / $limit);
 
-        $title            = 'Blog Décoration | Itran Papier Peint';
+        $title            = 'Blog Décoration | ITRAN WALLS';
         $meta_description = 'Conseils déco, tendances papier peint et inspiration intérieure pour votre maison au Maroc.';
 
         ob_start();
@@ -62,7 +62,7 @@ class BlogController {
             [$post['id']]
         )->fetchAll();
 
-        $title            = $post['meta_title'] ?: $post['title'] . ' | Itran Papier Peint';
+        $title            = $post['meta_title'] ?: $post['title'] . ' | ITRAN WALLS';
         $meta_description = $post['meta_description'] ?: $post['excerpt'] ?? '';
 
         ob_start();

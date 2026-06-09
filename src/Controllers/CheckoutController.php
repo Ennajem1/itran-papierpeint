@@ -23,7 +23,7 @@ class CheckoutController {
         $shipping = $this->cart->shipping();
         $total    = $this->cart->total();
 
-        $title = 'Finaliser ma Commande | Itran Papier Peint';
+        $title = 'Finaliser ma Commande | ITRAN WALLS';
         ob_start();
         require BASE_PATH . '/src/Views/pages/checkout.php';
         $content = ob_get_clean();

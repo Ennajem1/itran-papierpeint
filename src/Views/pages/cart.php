@@ -65,7 +65,7 @@
       <div class="summary-row summary-total"><strong>Total</strong><strong><?= number_format($total,0,',',' ') ?> MAD</strong></div>
       <a href="/commande" class="btn btn-primary btn-lg w-full">Passer la commande →</a>
       <a href="/categorie/tous" class="btn btn-secondary w-full" style="margin-top:var(--space-3);">← Continuer mes achats</a>
-      <a href="https://wa.me/212XXXXXXXXX?text=Bonjour, je voudrais finaliser ma commande" class="btn btn-whatsapp w-full" style="margin-top:var(--space-3);" target="_blank">Commander via WhatsApp</a>
+      <a href="https://wa.me/<?= preg_replace('/[^0-9]/', '', $_ENV['WHATSAPP_NUMBER'] ?? '212XXXXXXXXX') ?>?text=<?= urlencode('Bonjour ITRAN WALLS, je voudrais finaliser ma commande') ?>" class="btn btn-whatsapp w-full" style="margin-top:var(--space-3);" target="_blank">Commander via WhatsApp</a>
     </div>
   </div>
   <?php endif; ?>

@@ -15,8 +15,8 @@ class Mailer {
         $this->smtpPort  = (int)($_ENV['SMTP_PORT']  ?? 2525);
         $this->smtpUser  = $_ENV['SMTP_USER']  ?? '';
         $this->smtpPass  = $_ENV['SMTP_PASS']  ?? '';
-        $this->fromEmail = $_ENV['MAIL_FROM']   ?? 'noreply@itranpapierpeint.com';
-        $this->fromName  = $_ENV['MAIL_FROM_NAME'] ?? 'Itran Papier Peint';
+        $this->fromEmail = $_ENV['MAIL_FROM']   ?? 'noreply@itranwalls.com';
+        $this->fromName  = $_ENV['MAIL_FROM_NAME'] ?? 'ITRAN WALLS';
     }
 
     /**
@@ -44,7 +44,7 @@ class Mailer {
     public function sendOrderConfirmation(array $order, array $items): bool {
         $to      = $order['shipping_email'];
         $name    = $order['shipping_first_name'];
-        $subject = "✅ Commande #{$order['order_number']} confirmée — Itran Papier Peint";
+        $subject = "✅ Commande #{$order['order_number']} confirmée — ITRAN WALLS";
 
         $itemsHtml = '';
         foreach ($items as $item) {
@@ -100,7 +100,7 @@ class Mailer {
      * Send inquiry notification to admin
      */
     public function sendInquiryNotification(array $inquiry): bool {
-        $adminEmail = $_ENV['ADMIN_EMAIL'] ?? $_ENV['SMTP_USER'] ?? 'admin@itranpapierpeint.com';
+        $adminEmail = $_ENV['ADMIN_EMAIL'] ?? $_ENV['SMTP_USER'] ?? 'admin@itranwalls.com';
         $subject    = "📩 Nouveau message — {$inquiry['subject']} ({$inquiry['type']})";
 
         $html = $this->wrapHtml("
@@ -122,17 +122,17 @@ class Mailer {
      * Send welcome email on registration
      */
     public function sendWelcome(string $email, string $firstName): bool {
-        $subject = "Bienvenue chez Itran Papier Peint, {$firstName} !";
+        $subject = "Bienvenue chez ITRAN WALLS, {$firstName} !";
         $html = $this->wrapHtml("
             <h2 style='color:#1a1209;'>Bienvenue, {$firstName} !</h2>
-            <p style='color:#6b5a3a;'>Votre compte Itran Papier Peint a été créé avec succès.</p>
+            <p style='color:#6b5a3a;'>Votre compte ITRAN WALLS a été créé avec succès.</p>
             <p>Vous pouvez dès maintenant :</p>
             <ul style='color:#6b5a3a;'>
                 <li>Suivre vos commandes en temps réel</li>
                 <li>Sauvegarder vos articles favoris</li>
                 <li>Bénéficier d'offres exclusives</li>
             </ul>
-            <a href='" . ($_ENV['APP_URL'] ?? 'https://itranpapierpeint.com') . "/mon-compte'
+            <a href='" . ($_ENV['APP_URL'] ?? 'https://itranwalls.com') . "/mon-compte'
                style='display:inline-block;background:#c9a96e;color:#fff;padding:12px 28px;border-radius:6px;text-decoration:none;margin-top:16px;font-weight:600;'>
                 Accéder à mon compte
             </a>
@@ -152,7 +152,7 @@ class Mailer {
                     <table width='600' cellpadding='0' cellspacing='0' style='background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.08);max-width:600px;'>
                         <!-- Header -->
                         <tr><td style='background:#1a1209;padding:28px 32px;text-align:center;'>
-                            <h1 style='color:#c9a96e;margin:0;font-size:22px;letter-spacing:2px;'>ITRAN PAPIER PEINT</h1>
+                            <h1 style='color:#c9a96e;margin:0;font-size:22px;letter-spacing:2px;'>ITRAN WALLS</h1>
                             <p style='color:#8a7a5a;margin:4px 0 0;font-size:13px;'>Votre mur, votre histoire.</p>
                         </td></tr>
                         <!-- Body -->
@@ -162,8 +162,8 @@ class Mailer {
                         <!-- Footer -->
                         <tr><td style='background:#fdf8f0;padding:20px 32px;text-align:center;border-top:1px solid #e8d5b0;'>
                             <p style='margin:0;color:#8a7a5a;font-size:12px;'>
-                                Itran Papier Peint — Casablanca, Maroc<br>
-                                <a href='mailto:contact@itranpapierpeint.com' style='color:#c9a96e;'>contact@itranpapierpeint.com</a>
+                                ITRAN WALLS — Casablanca, Maroc<br>
+                                <a href='mailto:contact@itranwalls.com' style='color:#c9a96e;'>contact@itranwalls.com</a>
                             </p>
                         </td></tr>
                     </table>

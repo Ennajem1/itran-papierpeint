@@ -1,9 +1,9 @@
 <!-- src/Views/pages/admin/login.php -->
 <div class="login-card">
   <div class="login-logo">
-    <img src="/assets/img/brand/logo.png" alt="Itran Papier Peint">
+    <img src="/assets/img/brand/logo.png" alt="ITRAN WALLS">
     <h1>Espace Admin</h1>
-    <p>Itran Papier Peint</p>
+    <p>ITRAN WALLS</p>
   </div>
 
   <?php if (($error ?? null) === 'invalid'): ?>

@@ -21,7 +21,7 @@ class OrderController {
         }
 
         $orderItems = $this->model->getItems($order['id']);
-        $title = 'Commande Confirmée #' . $order['order_number'] . ' | Itran Papier Peint';
+        $title = 'Commande Confirmée #' . $order['order_number'] . ' | ITRAN WALLS';
 
         ob_start();
         require BASE_PATH . '/src/Views/pages/order-confirmation.php';

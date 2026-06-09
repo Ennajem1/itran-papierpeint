@@ -3,7 +3,7 @@
 
 class HomeController {
     public function index() {
-        $title            = 'Itran Papier Peint | N°1 Papier Peint au Maroc';
+        $title            = 'ITRAN WALLS | N°1 Papier Peint au Maroc';
         $meta_description = 'Spécialiste du papier peint au Maroc. Livraison partout au Maroc. Collections haut de gamme, estimateur gratuit, échantillons disponibles.';
 
         ob_start();
@@ -13,7 +13,7 @@ class HomeController {
     }
 
     public function calculator() {
-        $title            = 'Estimateur de Rouleaux Gratuit | Itran Papier Peint';
+        $title            = 'Estimateur de Rouleaux Gratuit | ITRAN WALLS';
         $meta_description = 'Calculez gratuitement le nombre de rouleaux de papier peint pour votre pièce. Outil précis et instantané.';
 
         ob_start();
@@ -23,7 +23,7 @@ class HomeController {
     }
 
     public function professionals() {
-        $title            = 'Espace Professionnels | Itran Papier Peint';
+        $title            = 'Espace Professionnels | ITRAN WALLS';
         $meta_description = 'Programme spécial architectes, décorateurs et professionnels du bâtiment. Tarifs B2B, échantillons gratuits.';
 
         ob_start();
@@ -33,7 +33,7 @@ class HomeController {
     }
 
     public function about() {
-        $title            = 'Notre Histoire | Itran Papier Peint';
+        $title            = 'Notre Histoire | ITRAN WALLS';
         $meta_description = 'Découvrez l\'histoire d\'Itran Decor et notre mission : démocratiser le beau papier peint au Maroc.';
 
         ob_start();

@@ -39,7 +39,7 @@
 
     <div class="confirmation-actions">
       <a href="/" class="btn btn-primary btn-lg">Retour à l'accueil</a>
-      <a href="https://wa.me/212XXXXXXXXX?text=Bonjour, je viens de passer la commande <?= urlencode($order['order_number']) ?>" 
+      <a href="https://wa.me/<?= preg_replace('/[^0-9]/', '', $_ENV['WHATSAPP_NUMBER'] ?? '212XXXXXXXXX') ?>?text=<?= urlencode('Bonjour ITRAN WALLS, commande #' . $order['order_number']) ?>"
          class="btn btn-whatsapp btn-lg" target="_blank">Contacter via WhatsApp</a>
     </div>
 

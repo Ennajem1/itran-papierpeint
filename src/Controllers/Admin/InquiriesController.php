@@ -21,7 +21,7 @@ class InquiriesController {
             $params
         )->fetchAll();
 
-        $title = 'Messages | Admin Itran Papier Peint';
+        $title = 'Messages | Admin ITRAN WALLS';
         ob_start();
         require \BASE_PATH . '/src/Views/pages/admin/inquiries.php';
         $content = ob_get_clean();

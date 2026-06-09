@@ -9,8 +9,8 @@ class InquiryController {
     }
 
     public function contact() {
-        $title            = 'Contactez-nous | Itran Papier Peint';
-        $meta_description = 'Contactez l\'équipe Itran Papier Peint. Disponibles via WhatsApp, email ou formulaire.';
+        $title            = 'Contactez-nous | ITRAN WALLS';
+        $meta_description = 'Contactez l\'équipe ITRAN WALLS. Disponibles via WhatsApp, email ou formulaire.';
         $success          = $_GET['sent'] ?? false;
         $error            = $_GET['error'] ?? false;
 

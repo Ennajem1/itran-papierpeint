@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= htmlspecialchars($title ?? 'Admin | Itran Papier Peint') ?></title>
+  <title><?= htmlspecialchars($title ?? 'Admin | ITRAN WALLS') ?></title>
   <link rel="icon" type="image/png" href="/assets/img/brand/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -125,7 +125,7 @@
 <!-- ═══════════════════════ SIDEBAR ═══════════════════════ -->
 <aside class="admin-sidebar">
   <div class="admin-logo">
-    <img src="/assets/img/brand/logo.png" alt="Itran Papier Peint">
+    <img src="/assets/img/brand/logo.png" alt="ITRAN WALLS">
     <span>Administration</span>
   </div>
 

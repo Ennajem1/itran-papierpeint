@@ -44,8 +44,8 @@ class CategoryController {
         $categories = $this->catModel->getAll();
 
         $title = $isAll
-            ? 'Toutes les Collections | Itran Papier Peint'
-            : (!empty($category['meta_title']) ? $category['meta_title'] : $category['name'] . ' | Itran Papier Peint');
+            ? 'Toutes les Collections | ITRAN WALLS'
+            : (!empty($category['meta_title']) ? $category['meta_title'] : $category['name'] . ' | ITRAN WALLS');
         $meta_description = $category['meta_description'] ?? 'Découvrez notre collection de papier peint au Maroc.';
 
         ob_start();

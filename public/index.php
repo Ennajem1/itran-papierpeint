@@ -32,6 +32,9 @@ if (($_ENV['APP_ENV'] ?? 'production') === 'development') {
     error_reporting(0);
 }
 
+// Global helpers
+require BASE_PATH . '/src/Core/helpers.php';
+
 // Autoloader (searches in src/ subdirectories)
 spl_autoload_register(function ($class) {
     // Extract base class name in case namespaces were used

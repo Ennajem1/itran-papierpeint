@@ -4,10 +4,12 @@
 class Session {
     public function start() {
         if (session_status() === PHP_SESSION_NONE) {
-            ini_set('session.cookie_httponly', 1);
-            ini_set('session.cookie_secure', isset($_SERVER['HTTPS']) ? 1 : 0);
-            ini_set('session.cookie_samesite', 'Strict');
-            session_start();
+            session_start([
+                'cookie_httponly' => true,
+                'cookie_secure'   => isset($_SERVER['HTTPS']),
+                'cookie_samesite' => 'Strict',
+                'use_strict_mode' => true,
+            ]);
         }
     }
 

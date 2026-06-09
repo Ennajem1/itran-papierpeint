@@ -3,7 +3,7 @@
   <div class="auth-container">
     <div class="auth-card">
       <div class="auth-header">
-        <img src="/assets/img/brand/logo.png" alt="Itran Papier Peint" class="auth-logo">
+        <img src="/assets/img/brand/logo.png" alt="ITRAN WALLS" class="auth-logo">
         <h1 class="auth-title">Connexion</h1>
         <p class="auth-subtitle">Accédez à votre espace personnel</p>
       </div>
@@ -50,7 +50,7 @@
 
     <!-- Side visual -->
     <div class="auth-visual" aria-hidden="true">
-      <img src="/assets/img/brand/hero.png" alt="Itran Papier Peint" class="auth-visual-img">
+      <img src="/assets/img/brand/hero.png" alt="ITRAN WALLS" class="auth-visual-img">
       <div class="auth-visual-overlay">
         <blockquote class="auth-quote">
           "Votre mur, votre histoire."

@@ -14,8 +14,8 @@ $currentLang = Lang::current();
   <div class="container nav-container">
     
     <!-- Logo — Actual Brand Logo -->
-    <a href="/" class="logo-link" aria-label="Itran Papier Peint - Accueil">
-      <img src="/assets/img/brand/logo.png" alt="Itran Decor - Décoration Intérieur" class="logo-img">
+    <a href="/" class="logo-link" aria-label="ITRAN WALLS - Accueil">
+      <img src="/assets/img/brand/logo.png" alt="ITRAN WALLS - Décoration Intérieur" class="logo-img">
     </a>
 
     <!-- Desktop Navigation -->

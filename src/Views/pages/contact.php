@@ -1,6 +1,6 @@
 <!-- CONTACT PAGE -->
 <div class="page-hero contact-hero" style="position:relative; overflow:hidden; min-height:280px; display:flex; align-items:center;">
-  <img src="/assets/img/ui/contact-bg.png" alt="Contactez Itran Papier Peint" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+  <img src="/assets/img/ui/contact-bg.png" alt="Contactez ITRAN WALLS" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
   <div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(26,26,46,0.85),rgba(26,26,46,0.4));z-index:1;"></div>
   <div class="container" style="position:relative;z-index:2;padding-top:var(--space-16);padding-bottom:var(--space-16);">
     <nav class="breadcrumb" style="color:rgba(255,255,255,0.7);margin-bottom:var(--space-4);">
@@ -82,7 +82,7 @@
             <span class="contact-info-icon">📧</span>
             <div>
               <strong>Email</strong>
-              <p><a href="mailto:contact@itranpapierpeint.com">contact@itranpapierpeint.com</a></p>
+              <p><a href="mailto:contact@itranwalls.com">contact@itranwalls.com</a></p>
             </div>
           </div>
           <div class="contact-info-item">
@@ -96,7 +96,7 @@
 
         <div class="whatsapp-cta-card">
           <p>💬 Réponse rapide via WhatsApp</p>
-          <a href="https://wa.me/212XXXXXXXXX" class="btn btn-whatsapp w-full" target="_blank">Ouvrir WhatsApp</a>
+          <a href="https://wa.me/<?= preg_replace('/[^0-9]/', '', $_ENV['WHATSAPP_NUMBER'] ?? '212XXXXXXXXX') ?>" class="btn btn-whatsapp w-full" target="_blank">Ouvrir WhatsApp</a>
         </div>
 
         <div class="contact-social">

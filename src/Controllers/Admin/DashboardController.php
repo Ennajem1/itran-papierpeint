@@ -34,7 +34,7 @@ class DashboardController {
             "SELECT * FROM inquiries ORDER BY created_at DESC LIMIT 5"
         )->fetchAll();
 
-        $title = 'Tableau de Bord | Admin Itran Papier Peint';
+        $title = 'Tableau de Bord | Admin ITRAN WALLS';
         ob_start();
         require \BASE_PATH . '/src/Views/pages/admin/dashboard.php';
         $content = ob_get_clean();

@@ -35,7 +35,7 @@ class ProductsController {
         )->fetchColumn();
 
         $pages = ceil($total / $perPage);
-        $title = 'Produits | Admin Itran Papier Peint';
+        $title = 'Produits | Admin ITRAN WALLS';
         ob_start();
         require \BASE_PATH . '/src/Views/pages/admin/products.php';
         $content = ob_get_clean();

@@ -15,7 +15,7 @@ class CustomerController {
     public function loginPage(): void {
         if ($this->auth->check()) { header('Location: /mon-compte'); exit; }
 
-        $title = 'Connexion | Itran Papier Peint';
+        $title = 'Connexion | ITRAN WALLS';
         $error = $_GET['error'] ?? null;
         ob_start();
         require BASE_PATH . '/src/Views/pages/account/login.php';
@@ -25,6 +25,7 @@ class CustomerController {
 
     // ─── Login POST ───────────────────────────────────────────────────────────
     public function login(): void {
+        csrf_validate();
         global $session;
         $email    = filter_var(trim($_POST['email'] ?? ''), FILTER_VALIDATE_EMAIL);
         $password = $_POST['password'] ?? '';
@@ -47,7 +48,7 @@ class CustomerController {
     public function registerPage(): void {
         if ($this->auth->check()) { header('Location: /mon-compte'); exit; }
 
-        $title = 'Créer un Compte | Itran Papier Peint';
+        $title = 'Créer un Compte | ITRAN WALLS';
         $error = $_GET['error'] ?? null;
         ob_start();
         require BASE_PATH . '/src/Views/pages/account/register.php';
@@ -57,6 +58,7 @@ class CustomerController {
 
     // ─── Register POST ────────────────────────────────────────────────────────
     public function register(): void {
+        csrf_validate();
         global $session;
         $firstName = strip_tags(trim($_POST['first_name'] ?? ''));
         $lastName  = strip_tags(trim($_POST['last_name'] ?? ''));
@@ -110,7 +112,7 @@ class CustomerController {
         $customer = $this->auth->user();
         $orders   = $this->model->getOrders($customer['id']);
 
-        $title = 'Mon Compte | Itran Papier Peint';
+        $title = 'Mon Compte | ITRAN WALLS';
         ob_start();
         require BASE_PATH . '/src/Views/pages/account/dashboard.php';
         $content = ob_get_clean();
@@ -122,7 +124,7 @@ class CustomerController {
         $this->requireAuth();
         $customer = $this->auth->user();
 
-        $title   = 'Modifier mon Profil | Itran Papier Peint';
+        $title   = 'Modifier mon Profil | ITRAN WALLS';
         $success = $_GET['saved'] ?? false;
         $error   = $_GET['error'] ?? null;
         ob_start();
@@ -175,7 +177,7 @@ class CustomerController {
             "SELECT * FROM order_items WHERE order_id = ?", [$order['id']]
         )->fetchAll();
 
-        $title = "Commande #{$order['order_number']} | Itran Papier Peint";
+        $title = "Commande #{$order['order_number']} | ITRAN WALLS";
         ob_start();
         require BASE_PATH . '/src/Views/pages/account/order-detail.php';
         $content = ob_get_clean();
@@ -203,7 +205,7 @@ class CustomerController {
             )->fetchAll();
         }
 
-        $title = 'Ma Liste de Souhaits | Itran Papier Peint';
+        $title = 'Ma Liste de Souhaits | ITRAN WALLS';
         ob_start();
         require BASE_PATH . '/src/Views/pages/account/wishlist.php';
         $content = ob_get_clean();

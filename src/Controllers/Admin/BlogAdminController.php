@@ -15,7 +15,7 @@ class BlogAdminController {
         $posts = $this->db->query(
             "SELECT * FROM blog_posts ORDER BY created_at DESC LIMIT 50"
         )->fetchAll();
-        $title = 'Articles Blog | Admin Itran Papier Peint';
+        $title = 'Articles Blog | Admin ITRAN WALLS';
         ob_start();
         require \BASE_PATH . '/src/Views/pages/admin/blog.php';
         $content = ob_get_clean();

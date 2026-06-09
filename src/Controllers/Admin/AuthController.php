@@ -9,7 +9,7 @@ class AuthController {
             header('Location: /admin/'); exit;
         }
         $error = $_GET['error'] ?? null;
-        $title = 'Admin — Connexion | Itran Papier Peint';
+        $title = 'Admin — Connexion | ITRAN WALLS';
         ob_start();
         require \BASE_PATH . '/src/Views/pages/admin/login.php';
         $content = ob_get_clean();

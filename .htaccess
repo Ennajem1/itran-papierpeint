@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine on
+    
+    # Do not apply to existing files in the root (like .htaccess itself, though it's hidden)
+    RewriteCond %{REQUEST_URI} !^/public/
+    
+    # Rewrite all requests to the public directory
+    RewriteRule ^(.*)$ /public/$1 [L]
+</IfModule>

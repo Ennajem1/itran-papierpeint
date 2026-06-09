@@ -11,7 +11,7 @@
 
         <?php if (isset($_GET['welcome'])): ?>
           <div class="alert alert-success" style="margin-bottom:24px;">
-            🎉 Bienvenue chez Itran Papier Peint, <?= htmlspecialchars($customer['first_name']) ?> !
+            🎉 Bienvenue chez ITRAN WALLS, <?= htmlspecialchars($customer['first_name']) ?> !
           </div>
         <?php endif; ?>
 
@@ -19,7 +19,7 @@
         <div class="account-welcome">
           <div class="welcome-text">
             <h1 class="account-page-title">Bonjour, <?= htmlspecialchars($customer['first_name']) ?> 👋</h1>
-            <p class="account-page-subtitle">Bienvenue dans votre espace personnel Itran Papier Peint.</p>
+            <p class="account-page-subtitle">Bienvenue dans votre espace personnel ITRAN WALLS.</p>
           </div>
           <div class="welcome-stats">
             <div class="welcome-stat">
